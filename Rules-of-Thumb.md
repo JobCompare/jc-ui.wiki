@@ -8,7 +8,10 @@
 * Single quotes over double quotes for strings
 * Shorter syntax over longer equivalent (unless longer equivalent is more readable)
 * Avoid nested code if possible
-* A file should have only one class; if a file has a class, then filename should be same as class name
+* A file should have only one class; if a file has a class, then file name should be same as class name
+* Write tests for any controllers, reducers, services, and utilities that has been changed.
+  * Overall unit test coverage should be 80% or higher
+  * Stateless React components are not tested
 
 # Naming Convention
 * Variable or function names for JS should start with a lowercase letter followed by camel case (e.g. `jobCompare`)
@@ -26,8 +29,10 @@
 * Never push to GitHub repository if there are failures in test and/or errors in lint; skipped tests and warnings are acceptable
 * Reduce the number of commits by squashing before sending pull requests
 * Pull with rebase: `git pull --rebase origin development`
+* Make sure the code in pull request works on your machine (this includes tests and lint)
 
 # Client-side only
 * Avoid using `<div>` tag for HTML or JSX unless there are no alternatives
 * Strictly follow the latest UI guidelines such as wireframes, mockups, prototypes, color palettes, font choice, etc.
 * If wrappers exist in `utils/wrappers`, use them. (i.e. use wrappers from `utils/wrappers/redux` instead of sample code mentioned by Redux tutorials)
+* Minimize the number of DOM elements being used.
