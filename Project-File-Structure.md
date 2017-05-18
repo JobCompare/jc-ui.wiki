@@ -4,6 +4,7 @@
 ├── bin/
 ├── app/
 |   ├── components/
+|   |   ├── micro/
 |   ├── reducers/
 |   ├── store/
 |   ├── styles/
@@ -44,14 +45,15 @@
 * `test`: unit tests for source code in `src`; all files that have suffix of `.test.js` or `.spec.js` belong here.
 * `utils`: any source code that can be used by `src`, but not part of core functionalities.
 
-# Redux and `src` Structure
-This project's `src` directory of this project follows closely to how Redux architecture is structured. The following is a brief recap of how Redux works:
+# Redux and `app` Structure
+This project's `app` directory of this project follows closely to how Redux architecture is structured. The following is a brief recap of how Redux works:
 1. A user interacts with **view** or **components**
 2. An **action** is triggered through view/components based on user's interaction
 3. A **reducer** takes information from an action in step 2 and converts current UI state to a new one.
 4. This new state is passed to **store** which updates view/components upon change
 
-The subdirectories of `src` are `components`, `reducers`, and `store`. An action can be created within components codebase.
+The subdirectories of `app` are `components`, `reducers`, and `store`. An action can be created within components codebase.
+    * `components/micro` - small stateless components that are not considered "containers"
 
 # `utils` Directory
 * `definitions`: any global variables, constants, functions, or objects are stored in here as *.js (not *.json)
