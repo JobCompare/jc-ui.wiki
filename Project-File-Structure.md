@@ -4,7 +4,7 @@
 ├── bin/
 ├── app/
 |   ├── components/
-|   |   ├── micro/
+|   |   ├── containers/
 |   ├── reducers/
 |   ├── store/
 |   ├── styles/
@@ -53,7 +53,7 @@ This project's `app` directory of this project follows closely to how Redux arch
 4. This new state is passed to **store** which updates view/components upon change
 
 The subdirectories of `app` are `components`, `reducers`, and `store`. An action can be created within components codebase.    
-* `components/micro` - small stateless components that are not considered "containers"
+* `components/containers` - Any components that can contain smaller components. 
 
 # `utils` Directory
 * `definitions`: any global variables, constants, functions, or objects are stored in here as *.js (not *.json)
